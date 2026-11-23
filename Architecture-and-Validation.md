@@ -22,6 +22,8 @@
 ## Preprints & Documentation
 - Preprint PDF: `Preprints/crv-science-public-apps-network.pdf`
 - Preprint PDF: `Preprints/genbank-vault-ncbi-5gate-multifasta.pdf`
+- Doc: `docs/SCIENTIFIC_METHODS.md`
+- Doc: `docs/USER_GUIDE.md`
 
 ## Standard Build & Test
 ```bash
